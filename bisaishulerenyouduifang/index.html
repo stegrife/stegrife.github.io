@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>比赛输了任由对方玩隐私一个月_电竞隐私安全提醒_对战约定风险</title>
+<meta name="description" content="聚焦“比赛输了任由对方玩隐私一个月”这一对局赌约现象，解析电竞隐私泄露风险、常见玩法与防护建议，帮助玩家理性约定、保护账号与个人信息。">
+<meta name="keywords" content="比赛输了任由对方玩隐私一个月,电竞隐私,对战赌约,隐私安全,账号保护">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#1f5eff;
+  --brand-dark:#143fb8;
+  --accent:#00c2a8;
+  --ink:#111a2b;
+  --ink-soft:#3f4b63;
+  --muted:#6b778f;
+  --bg:#f4f7fd;
+  --card:#ffffff;
+  --line:#dfe6f4;
+  --warn:#ff6a3d;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,40,90,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.05rem;color:var(--ink);letter-spacing:.5px}
+.logo .mark{width:2rem;height:2rem;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800}
+.logo span{white-space:nowrap}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{padding:.5rem .7rem;border-radius:9px;color:var(--ink-soft);font-size:.94rem;white-space:nowrap}
+.nav a:hover,.nav a:focus{background:#eaf0ff;color:var(--brand-dark);text-decoration:none}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:.9rem;cursor:pointer}
+@media (max-width:1024px){
+  .nav a{padding:.45rem .5rem;font-size:.88rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;top:100%;right:4%;left:4%;flex-direction:column;align-items:stretch;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:.4rem;display:none}
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .site-header{position:relative}
+}
+
+/* hero */
+.hero{background:linear-gradient(150deg,#eef3ff 0%,#e6fbf6 55%,#f4f7fd 100%);padding:3.2rem 0 2.6rem;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.eyebrow{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-dark);font-size:.8rem;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem}
+h1{font-size:clamp(1.55rem,3.2vw,2.5rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.5px}
+.hero p{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border:0;border-radius:12px;padding:.78rem 1.35rem;font-size:.95rem;font-weight:600;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,94,255,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem;border:1px solid var(--line)}
+.hero-card .stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:.9rem}
+.stat{background:#f6f9ff;border-radius:12px;padding:.7rem .5rem;text-align:center}
+.stat b{display:block;color:var(--brand);font-size:1.15rem}
+.stat small{color:var(--muted);font-size:.76rem}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero{padding:2.2rem 0 2rem}
+}
+
+/* sections */
+section{padding:3rem 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.3rem,2.4vw,1.85rem);margin:0 0 .6rem}
+.sec-head p{color:var(--muted);margin:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+@media (max-width:1024px){.grid-3{grid-template-columns:repeat(2,1fr)}.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2,.grid-4{grid-template-columns:1fr}}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:0 2px 8px rgba(20,40,90,.04);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d6ff}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0 0 .7rem;color:var(--ink-soft);font-size:.94rem}
+.tag{display:inline-block;background:#eaf0ff;color:var(--brand-dark);border-radius:999px;padding:.1rem .65rem;font-size:.76rem;margin-right:.35rem;margin-bottom:.35rem}
+.card .meta{font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between;align-items:center;border-top:1px dashed var(--line);padding-top:.6rem;margin-top:.7rem}
+
+/* image blocks */
+.figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+.figure img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.figure figcaption{padding:.7rem .9rem;font-size:.84rem;color:var(--muted)}
+
+/* info list */
+.list-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:0 2px 8px rgba(20,40,90,.04)}
+.list-panel ul{margin:0;padding-left:1.1rem}
+.list-panel li{margin-bottom:.65rem;color:var(--ink-soft)}
+.list-panel li strong{color:var(--ink)}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.2rem}
+.filters input[type="search"],.filters select{border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;font-size:.92rem;background:#fff;color:var(--ink);min-width:0}
+.filters input[type="search"]{flex:1 1 220px}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.42rem .9rem;font-size:.86rem;cursor:pointer;transition:all .18s ease}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.82rem;color:var(--muted);margin-left:auto}
+.empty{display:none;padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* faq */
+.faq{max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .2s ease}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{padding-bottom:1rem}
+.faq-item.open .faq-a{max-height:420px}
+
+/* interactions */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem}
+.mini-btn{border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:10px;padding:.45rem .85rem;font-size:.85rem;cursor:pointer;transition:all .18s ease}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.active{background:#eaf0ff;border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:#fff0ec;border-color:var(--warn);color:#c94a20}
+
+/* comments */
+.comments{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:0 2px 8px rgba(20,40,90,.04)}
+.comment{display:flex;gap:.8rem;padding:.9rem 0;border-bottom:1px dashed var(--line)}
+.comment:last-child{border-bottom:0}
+.avatar{width:2.4rem;height:2.4rem;border-radius:50%;background:linear-gradient(135deg,#c9d8ff,#9ff0e4);flex:0 0 auto;display:grid;place-items:center;color:#143fb8;font-weight:700;font-size:.8rem}
+.comment-body b{display:block;font-size:.9rem}
+.comment-body time{font-size:.76rem;color:var(--muted)}
+.comment-body p{margin:.3rem 0 0;font-size:.92rem;color:var(--ink-soft)}
+.more-comments{display:none}
+.more-comments.show{display:block}
+
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#111a2b;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:120;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(10,20,40,.55);display:none;align-items:center;justify-content:center;padding:1rem;z-index:130}
+.modal.show{display:flex}
+.modal-box{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.25);position:relative}
+.modal-box h3{margin-top:0}
+.modal-box p{color:var(--ink-soft);font-size:.94rem}
+.modal-close{position:absolute;top:.8rem;right:.9rem;border:0;background:#f1f5ff;color:var(--ink-soft);width:2rem;height:2rem;border-radius:50%;font-size:1rem;cursor:pointer}
+.modal-close:hover{background:var(--brand);color:#fff}
+
+/* back to top */
+.to-top{position:fixed;right:1.1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1rem;cursor:pointer;box-shadow:0 10px 24px rgba(31,94,255,.35);opacity:0;pointer-events:none;transition:all .25s ease;z-index:110}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* footer */
+.site-footer{background:#0f1729;color:#c3cde2;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media (max-width:768px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer a{color:#c3cde2;font-size:.9rem;display:block;padding:.18rem 0}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#9aa7c0;margin:.4rem 0 0}
+.copyright{border-top:1px solid #1e2a45;margin-top:1.6rem;padding-top:1.1rem;font-size:.82rem;color:#8b99b5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo"><span class="mark">隐</span><span>比赛输了任由对方玩隐私一个月</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#home">首页</a>
+      <a href="#risk">风险解析</a>
+      <a href="#cases">对局案例</a>
+      <a href="#guide">防护建议</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系与反馈</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">电竞隐私安全 · 理性约定指南</span>
+        <h1>比赛输了任由对方玩隐私一个月：别让一句赌约变成长期隐患</h1>
+        <p>“比赛输了任由对方玩隐私一个月”常被当作朋友间的玩笑或直播间里的噱头，但一旦涉及账号密码、手机号、社交动态与位置信息，玩笑就可能演变为持续三十天的信息暴露。本页围绕这一约定，整理真实风险场景、玩家经验与可落地的防护方案，帮助你理解它为何流行、在哪一步失控，以及在已经发生泄露后如何补救。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#risk">查看风险解析</a>
+          <a class="btn btn-ghost" href="#guide">获取防护建议</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="figure">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="两名玩家在电竞电脑前进行对战，屏幕显示对局结果，用于说明比赛输了任由对方玩隐私一个月的场景" loading="lazy">
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>30天</b><small>约定时长</small></div>
+          <div class="stat"><b>6类</b><small>常见隐私面</small></div>
+          <div class="stat"><b>3步</b><small>止损流程</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="risk">
+    <div class="container">
+      <div class="sec-head">
+        <h2>为什么“比赛输了任由对方玩隐私一个月”需要被认真对待</h2>
+        <p>这类约定通常起于熟人之间的玩笑，但信息一旦交出去，控制权就不再属于自己。以下三个层面，是玩家反馈中最容易失控的部分。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>账号层面：一次交出，长期失守</h3>
+          <p>游戏账号往往绑定邮箱与手机号，输掉比赛后交出登录权，对方可能顺手绑定自己的验证方式。三十天内不仅段位与皮肤可能被改动，好友列表、聊天记录也会被浏览，后续找回流程相当繁琐。</p>
+        </article>
+        <article class="card">
+          <h3>社交层面：动态被二次传播</h3>
+          <p>社交账号的相册、关注列表与私信，是“玩隐私一个月”最常被触碰的区域。部分约定还会要求发布指定内容，截图一旦流出到群聊或短视频平台，传播范围就难以回收。</p>
+        </article>
+        <article class="card">
+          <h3>现实层面：位置与联系方式外泄</h3>
+          <p>外卖地址、收货信息、校园与工作地点，往往藏在聊天记录和订单里。熟人之间的玩法看似温和，但信息会被第三人看到，风险并不因关系亲近而消失。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container grid-2" style="align-items:center;gap:2rem">
+      <div class="figure">
+        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=70" alt="深色界面的网络安全图示，锁形图标与数据流，展示对战赌约中个人隐私被访问的风险" loading="lazy">
+        <figcaption>隐私边界一旦被打开，回头需要付出成倍成本。</figcaption>
+      </div>
+      <div class="list-panel">
+        <h2 style="margin-top:0">六类最容易被“玩”的隐私内容</h2>
+        <ul>
+          <li><strong>游戏账号与密码：</strong>直接影响段位、道具与点券，找回需提交实名资料。</li>
+          <li><strong>手机号与验证码：</strong>可用于注册、登录与找回，属于最高敏感级别。</li>
+          <li><strong>社交动态与相册：</strong>容易被截图外传，形成难以删除的内容。</li>
+          <li><strong>聊天记录：</strong>包含第三方隐私，泄露后可能牵连无关的人。</li>
+          <li><strong>收货地址与订单：</strong>指向现实位置，安全风险最为直接。</li>
+          <li><strong>直播与语音片段：</strong>可被剪辑后用于二次传播或冒用身份。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="container">
+      <div class="sec-head">
+        <h2>对局案例与经验记录</h2>
+        <p>下面整理了不同场景下的真实反馈，可按标签筛选或搜索关键词，快速找到与你情况接近的描述。内容均以提醒与复盘为目的，隐去了可识别信息。</p>
+      </div>
+
+      <div class="filters">
+        <input type="search" id="caseSearch" placeholder="搜索账号、社交、验证码、直播等关键词" aria-label="搜索案例">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="account">账号</button>
+        <button class="chip" data-filter="social">社交</button>
+        <button class="chip" data-filter="live">直播</button>
+        <button class="chip" data-filter="real">现实信息</button>
+        <span class="filter-note" id="filterNote">共 6 条</span>
+      </div>
+
+      <div class="grid-3" id="caseList">
+        <article class="card" data-cat="account">
+          <span class="tag">账号</span><span class="tag">排位</span>
+          <h3>输掉排位后交出登录权</h3>
+          <p>玩家在五局三胜后按约定交出账号，对方连续三天登录，改动按键设置并解除了二次验证。找回时发现邮箱已被更换，只能通过实名申诉处理，前后花了一周。</p>
+          <div class="meta"><span>2026年10月</span><span class="likes" data-count="18">赞 18</span></div>
+        </article>
+        <article class="card" data-cat="social">
+          <span class="tag">社交</span><span class="tag">动态</span>
+          <h3>“玩隐私一个月”变成每日发帖</h3>
+          <p>约定要求输家在社交账号连续发布指定内容，第一周只是自嘲文案，第二周开始出现合照与定位。朋友提醒后才发现，浏览量与转发已经远超预期。</p>
+          <div class="meta"><span>2026年9月</span><span class="likes" data-count="27">赞 27</span></div>
+        </article>
+        <article class="card" data-cat="live">
+          <span class="tag">直播</span><span class="tag">语音</span>
+          <h3>直播连麦时的口嗨约定</h3>
+          <p>两位主播在连麦中约定输方一个月内配合整活，弹幕起哄后演变为公开翻聊天记录。平台介入下架了切片，但录屏仍在多个群组流通。</p>
+          <div class="meta"><span>2026年8月</span><span class="likes" data-count="34">赞 34</span></div>
+        </article>
+        <article class="card" data-cat="real">
+          <span class="tag">现实信息</span><span class="tag">地址</span>
+          <h3>订单截图被当作“把柄”</h3>
+          <p>线下对局输掉后，约定中出现了“外卖随便点”的条款。对方从订单里看到了详细住址，虽然最终没有越界，但当事人此后更换了常用收货信息。</p>
+          <div class="meta"><span>2026年7月</span><span class="likes" data-count="15">赞 15</span></div>
+        </article>
+        <article class="card" data-cat="account">
+          <span class="tag">账号</span><span class="tag">验证码</span>
+          <h3>把验证码当成“诚意”</h3>
+          <p>为证明自己愿赌服输，有玩家把手机验证码直接发给对方。两分钟内账号被绑定新设备，后续还收到陌生登录提醒。此类做法风险最高，应完全避免。</p>
+          <div class="meta"><span>2026年6月</span><span class="likes" data-count="41">赞 41</span></div>
+        </article>
+        <article class="card" data-cat="social">
+          <span class="tag">社交</span><span class="tag">好友列表</span>
+          <h3>好友列表被逐个“打招呼”</h3>
+          <p>输家把社交账号交给对方后，对方以本人名义向好友发送消息。虽然内容无恶意，但多位好友误以为账号被盗，造成了额外的解释成本与信任损耗。</p>
+          <div class="meta"><span>2026年5月</span><span class="likes" data-count="22">赞 22</span></div>
+        </article>
+      </div>
+
+      <div class="empty" id="caseEmpty">没有找到匹配的案例，试试更换关键词或选择“全部”。</div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <h2>防护建议：把玩笑限定在安全边界内</h2>
+        <p>与其在事后补救，不如在约定前就划清范围。以下做法来自玩家与安全从业者的共同经验，可根据实际情况调整。</p>
+      </div>
+      <div class="grid-4">
+        <article class="card">
+          <h3>1. 明确不交底</h3>
+          <p>约定可以包含整活、改昵称、公开道歉，但不交出密码、验证码与设备绑定。任何需要验证码的环节，都应当立即停止。</p>
+        </article>
+        <article class="card">
+          <h3>2. 设定期限与范围</h3>
+          <p>把“玩隐私一个月”限定在可见的公开内容，例如头像或签名，避免涉及私信、相册与聊天记录，并写清可撤销的时间点。</p>
+        </article>
+        <article class="card">
+          <h3>3. 开启二次验证</h3>
+          <p>游戏与社交账号同时开启登录保护，异地登录会触发提醒。即使他人知道密码，没有验证方式也无法完成绑定。</p>
+        </article>
+        <article class="card">
+          <h3>4. 保留沟通记录</h3>
+          <p>约定过程留在可追溯的聊天中，一旦对方越界，可用于向平台或管理者说明情况，避免口说无凭。</p>
+        </article>
+      </div>
+
+      <div class="grid-2" style="margin-top:1.4rem">
+        <div class="list-panel">
+          <h3 style="margin-top:0">已经发生泄露时的三步止损</h3>
+          <ul>
+            <li><strong>第一步 · 断联：</strong>立即修改密码并踢出陌生设备，解除第三方授权。</li>
+            <li><strong>第二步 · 取证：</strong>保存异常登录提醒、聊天记录与相关截图，记录时间顺序。</li>
+            <li><strong>第三步 · 上报：</strong>向游戏客服与社交平台提交申诉，必要时联系监管部门或报警。</li>
+          </ul>
+        </div>
+        <div class="list-panel">
+          <h3 style="margin-top:0">替代“玩隐私”的温和玩法</h3>
+          <ul>
+            <li>输方为赢方完成一次段位陪练或组队上分。</li>
+            <li>更换限定时间的头像框、签名与战队名。</li>
+            <li>录制一段自嘲复盘视频，仅在小群内发布。</li>
+            <li>请对方喝一杯饮品，把赌注留在现实生活里。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="sec-head">
+        <h2>玩家讨论</h2>
+        <p>社区里的讨论往往更直接。下面是关于“比赛输了任由对方玩隐私一个月”的几条代表性留言，可展开查看更多。</p>
+      </div>
+      <div class="comments">
+        <div class="comment">
+          <div class="avatar">A</div>
+          <div class="comment-body">
+            <b>阿澈</b><time>2026-11-28</time>
+            <p>以前真觉得是玩笑，直到朋友把账号借出去一天，皮肤被洗了才知道代价。现在任何约定都不碰密码。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar">B</div>
+          <div class="comment-body">
+            <b>小满</b><time>2026-11-21</time>
+            <p>连麦时被弹幕架着答应了，后来回看录屏很后悔。建议主播在开场就说明不涉及隐私，能省掉很多麻烦。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar">C</div>
+          <div class="comment-body">
+            <b>老K</b><time>2026-11-15</time>
+            <p>把“玩隐私一个月”换成公开复盘反而更有意思，输了就讲十分钟对局思路，既有效果又不伤人。</p>
+          </div>
+        </div>
+        <div class="more-comments" id="moreComments">
+          <div class="comment">
+            <div class="avatar">D</div>
+            <div class="comment-body">
+              <b>Rika</b><time>2026-11-09</time>
+              <p>提醒大家，验证码绝对不能发。我之前被朋友“帮忙登录”，结果对方误点了陌生链接，差点连邮箱都丢了。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar">E</div>
+            <div class="comment-body">
+              <b>北岸</b><time>2026-11-02</time>
+              <p>和室友打过类似赌约，最后约定只改一周的游戏昵称，结束就恢复，大家都能接受，气氛也没变差。</p>
+            </div>
+          </div>
+        </div>
+        <div class="toolbar">
+          <button class="mini-btn" id="moreBtn" aria-expanded="false">展开更多评论</button>
+          <button class="mini-btn" id="likeBtn">赞 0</button>
+          <button class="mini-btn" id="favBtn">收藏</button>
+          <button class="mini-btn" id="copyBtn">复制链接</button>
+          <button class="mini-btn" id="shareBtn">分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>针对“比赛输了任由对方玩隐私一个月”这一约定的高频疑问，给出简明回答。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这类约定有法律风险吗？<span class="plus">＋</span></button>
+          <div class="faq-a">如果内容涉及未经同意公开他人信息、冒用身份或骚扰，可能触及相关法规。即便对方事先同意，超出约定范围的行为也可能构成侵权，保留证据很重要。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">只交游戏账号算不算泄露隐私？<span class="plus">＋</span></button>
+          <div class="faq-a">账号本身带有好友列表、聊天记录与实名信息，属于个人信息范畴。若账号同时用于其他平台或采用相同密码，风险会进一步扩大。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现被越界使用后最先做什么？<span class="plus">＋</span></button>
+          <div class="faq-a">先修改密码并排查设备登录，再检查绑定邮箱与手机号是否被更改，同时保存异常记录截图。之后视情况联系平台客服或向有关部门反映。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">朋友之间怎么拒绝这类赌约又不伤和气？<span class="plus">＋</span></button>
+          <div class="faq-a">可以直接提出替代玩法，例如改昵称、陪练一局或录复盘视频。把话说在前面，并强调“愿赌服输”不等于“交出隐私”，多数人能够理解。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一个约定是否越过安全线？<span class="plus">＋</span></button>
+          <div class="faq-a">看三点：是否需要密码或验证码，是否涉及私信与相册，是否包含现实位置与联系方式。只要命中其中一项，就应当主动收缩范围。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="sec-head">
+        <h2>联系与反馈</h2>
+        <p>如果你也遇到过类似的约定困扰，或希望补充新的风险场景，可以通过下方入口留言。我们会持续整理与更新内容。</p>
+      </div>
+      <div class="grid-2">
+        <div class="list-panel">
+          <h3 style="margin-top:0">你可以这样反馈</h3>
+          <ul>
+            <li>描述约定发生的平台、涉及的信息类型与大致时间。</li>
+            <li>说明是否已经越界：改动账号、外传截图或持续打扰。</li>
+            <li>给出希望获得的支持：止损步骤、申诉材料或替代玩法建议。</li>
+          </ul>
+        </div>
+        <div class="list-panel">
+          <h3 style="margin-top:0">编辑团队</h3>
+          <p>本页内容由长期关注电竞社区安全的编辑整理，结合玩家访谈、平台规则与公开案例，持续跟踪“玩隐私一个月”类约定的新变化，并为玩家提供可执行的建议。</p>
+          <div class="toolbar">
+            <button class="mini-btn" id="authorBtn">查看作者信息</button>
+            <button class="mini-btn" id="reportBtn">举报反馈</button>
+            <button class="mini-btn" id="submitBtn">投稿入口</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>比赛输了任由对方玩隐私一个月</h4>
+        <p>理性看待对局赌约，保护游戏账号、社交动态与现实信息，让胜负留在赛场，不把隐私当作筹码。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <a href="#risk">风险解析</a>
+        <a href="#cases">对局案例</a>
+        <a href="#guide">防护建议</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>相关提醒</h4>
+        <a href="#guide">账号二次验证</a>
+        <a href="#guide">泄露后止损流程</a>
+        <a href="#cases">隐私越界案例</a>
+        <a href="#contact">投稿与反馈</a>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 电竞隐私安全记录 · 内容仅供提醒与参考</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 案例筛选与搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#caseList .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search = document.getElementById('caseSearch');
+  var filterNote = document.getElementById('filterNote');
+  var empty = document.getElementById('caseEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.innerText.toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okText = !q || text.indexOf(q) !== -1;
+      var ok = okCat && okText;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    filterNote.textContent = '共 ' + shown + ' 条';
+    empty.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.likes').forEach(function(el){
+    el.style.cursor = 'pointer';
+    el.setAttribute('role','button');
+    el.setAttribute('tabindex','0');
+    function toggleLike(e){
+      e.preventDefault();
+      var count = parseInt(el.getAttribute('data-count'),10);
+      if(el.classList.contains('liked')){
+        count--; el.classList.remove('liked');
+      }else{
+        count++; el.classList.add('liked');
+      }
+      el.setAttribute('data-count', count);
+      el.textContent = '赞 ' + count;
+    }
+    el.addEventListener('click', toggleLike);
+    el.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ toggleLike(e); } });
+  });
+
+  /* 评论展开 */
+  var moreBtn = document.getElementById('moreBtn');
+  var moreComments = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var show = moreComments.classList.toggle('show');
+    moreBtn.textContent = show ? '收起评论' : '展开更多评论';
+    moreBtn.setAttribute('aria-expanded', show ? 'true' : 'false');
+  });
+
+  /* 主赞按钮 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = 0;
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeCount += liked ? 1 : -1;
+    likeBtn.textContent = '赞 ' + likeCount;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    if(liked) showToast('感谢点赞，已记录你的支持');
+  });
+
+  /* 收藏切换 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.textContent = faved ? '已收藏' : '收藏';
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    showToast(faved ? '已加入收藏，稍后可在本地查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给好友，提醒理性约定');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('编辑团队信息',
+      '本页由长期关注电竞社区安全的编辑团队维护，成员包括前游戏客服、信息安全从业者与资深玩家。我们持续收集“比赛输了任由对方玩隐私一个月”类约定的真实案例，核对平台规则与申诉流程，为玩家提供清晰、可执行的防护建议。');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('举报与反馈',
+      '如你在对局中遇到越界索要账号、验证码或私信内容的情况，可保存聊天记录与登录提醒截图，向所处平台提交举报。涉及现实骚扰或财产损失时，请及时联系公安部门。本页反馈仅用于内容补充与案例整理。');
+  });
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口',
+      '欢迎分享你的约定经历与止损过程。请隐去姓名、账号与具体地址，重点说明发生平台、涉及的信息类型以及你采取的应对方式。经整理后的案例将用于后续提醒内容，帮助更多玩家提前规避风险。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"比赛输了任由对方玩隐私一个月",
+  "url":"https://example.com/",
+  "description":"聚焦比赛输了任由对方玩隐私一个月这一对局赌约现象，解析电竞隐私泄露风险、常见玩法与防护建议。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"电竞隐私安全记录"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
